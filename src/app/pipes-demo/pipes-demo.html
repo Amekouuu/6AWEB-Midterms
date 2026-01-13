@@ -1,0 +1,78 @@
+
+<section class="pipes-demo">
+
+  <div class ="time-container">
+  <h1>The time is: {{ presentDate | date:'medium' }}</h1>
+  <p><strong>Live Time:</strong> {{ time$ | async | date:'mediumTime' }}</p></div>
+
+  <hr>
+
+  <div class="date-container">
+    <h1>Date Formats</h1>
+    <p><strong>Short Date:</strong> {{ presentDate | date:'shortDate' }}</p>
+    <p><strong>Full Date:</strong> {{ presentDate | date:'fullDate' }}</p>
+    <p><strong>Custom Format (M/dd/yyyy):</strong> {{ presentDate | date:'M/dd/yyyy' }}</p>
+    <p><strong>Hours and Minutes:</strong> {{ presentDate | date:'h:mm a' }}</p>
+  </div>
+
+  <hr>
+
+  <div class="chained-pipes">
+    <h1>Chained Pipes (Date + Case)</h1>
+    <p>Date with uppercase :- {{ presentDate | date:'fullDate' | uppercase }}</p>
+    <p>Date with lowercase :- {{ presentDate | date:'medium' | lowercase }}</p>
+  </div>
+
+  <hr>
+
+  <div class="currency-container">
+    <h1>Currency Pipe</h1>
+    <p>{{ price | currency:'$':'symbol' }}</p>
+    <p>{{ price | currency:'JPY' }}</p>
+  </div>
+
+  <hr>
+
+  <div class="slice-container">
+    <h1>Slice Pipe (Fruits Array)</h1>
+    <p><strong>Start index (2):</strong> {{ Fruits | slice:2 }}</p>
+    <p><strong>Start and end index (1:4):</strong> {{ Fruits | slice:1:4 }}</p>
+    <p><strong>Negative index (-2):</strong> {{ Fruits | slice:-2 }}</p>
+    <p><strong>Negative start and end index (-4:-2):</strong> {{ Fruits | slice:-4:-2 }}</p>
+  </div>
+
+  <hr>
+
+  <div class ="decimal-pipe">
+    <h1> Decimal Pipe </h1>
+    <p> {{decimalNum1 | number}} {{decimalNum2 | number}}</p>
+  </div>
+
+  <hr>
+
+  <div class = "percent-pipe">
+    <h1> Percent Pipe </h1>
+    <p> Success Rate: {{ .69 | percent }}</p>
+    <p> Loading Progress: {{ .67 | percent: '1.1-1'}}</p>
+  </div>
+
+  <hr>
+
+  <div class="titlecase-pipe">
+    <h1>TitleCase Pipe</h1>
+    <p>OG: {{ title }}</p>
+    <p>Formatted: {{ title | titlecase }}</p>
+  </div>
+
+  <hr>
+
+  <div class="json-pipe">
+    <h1>JSON Pipe</h1>
+    <p>Fruits Array:</p>
+    <pre>{{ Fruits | json }}</pre>
+  </div>
+
+
+  <footer>
+    <p>Prepared by: <strong>Mekodog</strong></p>
+  </footer> </section>

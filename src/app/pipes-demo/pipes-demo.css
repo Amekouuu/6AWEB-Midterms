@@ -1,0 +1,91 @@
+.pipes-demo {
+  background: linear-gradient(135deg, #f4f8fb, #e8f1f8);
+  padding: 2.5rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #0b3c5d;
+}
+
+/* Headings */
+.pipes-demo h1 {
+  color: #0b3c5d;
+  border-left: 6px solid #d4af37;
+  padding-left: 0.75rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+/* Paragraphs */
+.pipes-demo p {
+  color: #1f2f3d;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Section Containers */
+.date-container,
+.chained-pipes,
+.currency-container,
+.slice-container,
+.async-time,
+.decimal-pipe,
+.percent-pipe,
+.titlecase-pipe,
+.json-pipe {
+  background-color: #ffffff;
+  border: 1px solid #dce6ef;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1.75rem 0;
+  box-shadow: 0 8px 20px rgba(11, 60, 93, 0.1);
+}
+
+/* Gold emphasis */
+strong {
+  color: #b8962e;
+}
+
+/* Horizontal Rule */
+hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(to right, #0b3c5d, #d4af37);
+  margin: 2.5rem 0;
+}
+
+/* Async Time Highlight */
+.async-time {
+  background: linear-gradient(135deg, #0b3c5d, #164a6e);
+  color: #ffffff;
+}
+
+.async-time h1 {
+  color: #ffd966;
+  border-left-color: #ffd966;
+}
+
+.async-time p {
+  color: #ffffff;
+}
+
+/* JSON Pipe */
+.json-pipe pre {
+  background-color: #0b3c5d;
+  color: #ffd966;
+  padding: 1.25rem;
+  border-radius: 10px;
+  overflow-x: auto;
+  font-size: 0.9rem;
+}
+
+/* Footer */
+footer {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid #d4af37;
+  text-align: center;
+  color: #0b3c5d;
+}
+
+footer strong {
+  color: #d4af37;
+}
